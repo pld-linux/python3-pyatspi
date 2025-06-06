@@ -8,7 +8,7 @@ Summary:	AT-SPI Python bindings
 Summary(pl.UTF-8):	Wiązania AT-SPI dla Pythona
 Name:		python-%{module}
 Version:	2.46.1
-Release:	3
+Release:	4
 License:	LGPL v2
 Group:		Development/Languages/Python
 Source0:	https://download.gnome.org/sources/pyatspi/2.46/%{module}-%{version}.tar.xz
@@ -62,10 +62,13 @@ Ten pakiet dostarcza wiązania AT-SPI dla Pythona 3.
 %{__autoconf}
 %{__autoheader}
 %{__automake}
+
+%define configuredir ..
+
 %if %{with python3}
 mkdir -p py3
 cd py3
-../%configure \
+%configure \
 	--host=%{_host_alias} \
 	--build=%{_build_alias} \
 	--with-python="%{__python3}"
@@ -76,7 +79,7 @@ cd ..
 %if %{with python2}
 mkdir -p py2
 cd py2
-../%configure \
+%configure \
 	--host=%{_host_alias} \
 	--build=%{_build_alias} \
 	--with-python="%{__python}"
