@@ -2,12 +2,12 @@
 Summary:	AT-SPI Python 3 bindings
 Summary(pl.UTF-8):	Wiązania AT-SPI dla Pythona 3
 Name:		python3-%{module}
-Version:	2.58.1
+Version:	2.58.2
 Release:	1
 License:	LGPL v2
 Group:		Development/Languages/Python
 Source0:	https://download.gnome.org/sources/pyatspi/2.58/%{module}-%{version}.tar.xz
-# Source0-md5:	6b50cbacb21540d573fb854808eb783c
+# Source0-md5:	f7e9e8434159258031661ef9b86cc081
 URL:		https://wiki.linuxfoundation.org/accessibility/d-bus
 BuildRequires:	meson >= 0.46.0
 BuildRequires:	ninja >= 1.5
